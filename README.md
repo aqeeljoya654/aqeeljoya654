@@ -4,17 +4,17 @@
 💡 Passionate about **NLP, Time Series Forecasting, and Data Analytics**  
 
 
-## 🔧 Skills & Tools  
-- **Programming**: Python, SQL  
-- **Data Science**: Pandas, NumPy, Matplotlib, Seaborn  
-- **Data Analysis**: Data cleaning, visualization, exploratory analysis
-- **Other**: Git, Jupyter Notebooks , Google Colab, Excel, Tableau
-
-
-## 📂 Featured Projects  
-🔹 **[Fake News Detection (NLP, ML/DL)](https://github.com/aqeeljoya654/Fake-vs-Real-News-Classification)** – Classifying real vs fake news using TF-IDF, ML models, and a Keras Deep Learning model.  
-🔹 **[Global Energy Analysis](https://github.com/aqeeljoya654/global-energy-emissions-analysis)** – EDA & visualization of worldwide energy consumption/production trends.  
-🔹 **[Stock Price Prediction (LSTM)](https://github.com/aqeeljoya654/Stock-Price-Prediction-with-LSTMs)** – Time series forecasting of stock prices using deep learning.  
+Skills & Tools
+Programming: Python, SQL
+Data science: Pandas, NumPy, Matplotlib, Seaborn, scikit-learn, TensorFlow/Keras, XGBoost
+Data analysis: data cleaning, visualization, exploratory analysis
+Other: Git, Jupyter Notebook, Google Colab, Excel
+Projects
+Digital Payment Fraud Detection: fraud detection on highly imbalanced card transactions, comparing class weights, SMOTE, Random Forest and XGBoost.
+Fake News Detection: classifying real and fake news with TF-IDF, machine learning models and a Keras neural network.
+Stock Price Prediction with LSTM: time series forecasting of stock prices with a Keras LSTM.
+Global Energy & Emissions Analysis: exploration, emissions forecast and country clustering using Our World in Data.
+ 
 
 ## 🌍 About Me  
 - 🔭 Currently building projects in **ML & DL**  
